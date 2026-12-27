@@ -1,1 +1,11 @@
+#include<stdio.h>
+#include<stdlib.h>
 
+int main()
+{
+    float a= 3.14159265;
+    double b= 3.141459265;
+    
+    printf ("value %f\n",a);
+    printf ("value %lf", b);
+    return 0;
