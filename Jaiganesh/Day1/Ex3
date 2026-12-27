@@ -1,1 +1,18 @@
+#include<stdio.h>
+#include<stdlib.h>
 
+int main()
+{
+
+float area,  perimeter;
+float length = 12.5;
+int width = 8;
+
+area = length*width;
+
+printf ("Area = %.2f\n", area) ;
+
+perimeter = 2*(length + width);
+
+printf ("perimeter = %.2f\n", perimeter) ;
+}
