@@ -1,3 +1,22 @@
-deii thuma work avuthu da 
+#include<stdio.h>
+#include<stdlib.h>
+
+int main()
+{
+    printf("__Student record__\n") ;
+    
+    int a=11;
+    printf("roll %d\n",a) ;
+    
+    float b = 78.1;
+    printf("Mark %.1f\n", b) ;
+    
+    char c = 'A';
+    printf ("Grade %c\n", c) ;
+    
+    float d=81.25;
+    printf("Average %.2f\n", d) ;
+    return 0;
+}
 
 
