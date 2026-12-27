@@ -1,1 +1,20 @@
+#include<stdio.h>
+#include<stdlib.h>
 
+int main()
+{
+    char a='A';
+    printf("character value %c\n",a);
+    printf("ASCII VALUE %d\n", a) ;
+    
+    char A='a';
+    printf("character value %c\n", A);
+    printf ("ASCII VALUE %d\n", A);
+    
+    int difference;
+    
+    difference = A-a;
+    printf ("difference %d", difference);
+    return 0;
+    
+}
