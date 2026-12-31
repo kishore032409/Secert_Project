@@ -1,1 +1,18 @@
+#include<stdio.h>
+#include<conio.h>
+int main(){
+int a;
+float b;
+char c = 'B';
 
+printf("Enter a phone model:");
+scanf("%d",&a);
+printf("Enter a battery percentage:");
+scanf("%f",&b);
+printf("Enter a colour letter:");
+scanf("%c",&c);
+
+printf("Model %d",a);
+printf("Battery percentage %f",b);
+printf("Colour %c",c);
+}
