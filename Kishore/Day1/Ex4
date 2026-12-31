@@ -1,1 +1,6 @@
 
+#include<stdio.h>
+int main (){
+printf("%d\n%f\n%f\n%d\n%d\n",7/2,7/2.0,(float)7/2,'A' + 1,10%3*2);
+return 0;
+}
