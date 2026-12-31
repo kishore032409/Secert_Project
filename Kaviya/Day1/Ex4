@@ -1,1 +1,21 @@
+include <stdio.h>
+
+int main()
+{
+    char shop = 'A';
+    int bill_no = 143;
+    double amount = 1170.75;
+
+    printf("----------------------------\n");
+    printf("\tSHOP RECEIPT\n");
+    printf("----------------------------\n");
+
+    printf("Shop Letter:\t%c\n", shop);
+    printf("Bill Number:\t%d\n", bill_no);
+    printf("Amount:\t\tRs %.2lf\n", amount);
+
+    printf("----------------------------\n");
+
+    return 0;
+}
 
