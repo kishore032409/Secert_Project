@@ -1,1 +1,10 @@
+#include<stdio.h>
+int main ()
+{
+int age = 19;
+printf("%d",age==18 || age>18);
+printf("%d",age<21);
+printf("%d",age>=18 && age<=25);
+printf("%d",age!=19);
+}
 
