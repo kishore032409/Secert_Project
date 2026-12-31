@@ -1,1 +1,12 @@
 
+#include <stdio.h>
+#include<conio.h>
+
+void main()
+{
+    int score = 250;
+    float accuracy = 87.5;
+    char rank = 'S';
+
+    printf("My score is %d, accuracy is %f and rank is %c", score, accuracy, rank);
+}
