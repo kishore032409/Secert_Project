@@ -1,13 +1,13 @@
 #include <stdio.h>
 
-int main() {
-    int a, b, sum;
+int main()
+{
+    int book_id = 101;
+    float price = 249.50;
+    char shelf = 'B';
 
-    printf("Enter two numbers: ");
-    scanf("%d %d", &a, &b);
-
-    sum = a + b;
-    printf("Sum = %d\n", sum);
+    printf("Book %d | Rs %.2f | Shelf %c",
+           book_id, price, shelf);
 
     return 0;
 }
