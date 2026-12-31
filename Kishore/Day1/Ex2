@@ -1,1 +1,16 @@
+#include<stdio.h> 
+int main(){
 
+int rupees = 1275;
+int n500 = rupees/500;
+rupees = rupees%500;
+int n100 = rupees/100;
+rupees = rupees%100;
+int n10 = rupees/10;
+rupees = rupees%10;
+
+printf("500×%d\t",n500);
+printf("100×%d\t",n100);
+printf("10×%d",n10);
+
+}
