@@ -1,1 +1,20 @@
+#include<stdio.h>
+int main()
+{
+int a,b,c;
 
+printf("Enter a number for a : ");
+scanf("%d",&a);
+printf("Enter a number for b : ");
+scanf("%d",&b);
+printf("Enter a number for c : ");
+scanf("%d",&c);
+
+if(a+b>c && a+c>b && b+c>a)
+{
+printf("Valid");
+} 
+else
+{printf("invalid");
+}
+}
