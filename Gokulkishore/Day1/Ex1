@@ -1,1 +1,16 @@
 
+#include <stdio.h>
+#include<conio.h>
+
+void main()
+{
+    int speed = 50;
+    float mileage = 45.5;
+    char brand = 'H';
+    double price = 12500.50;
+
+    printf("Speed = %d km/h\n", speed);
+    printf("Mileage = %.1f km/l\n", mileage);
+    printf("Brand = %c\n", brand);
+    printf("Price = %.2lf\n", price);
+}
