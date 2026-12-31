@@ -1,1 +1,25 @@
+include <stdio.h>
+
+int main()
+{
+    int id1 = 101, id2 = 102, id3 = 103;
+
+    float price1 = 250.50;
+    float price2 = 450.75;
+    float price3 = 120.00;
+
+    char cat1 = 'A', cat2 = 'B', cat3 = 'C';
+
+    printf("Product Price List\n");
+    printf("-------------------------------\n");
+
+    printf("%-10s %10s %10s\n",
+           "ID", "Price", "Category");
+
+    printf("%-10d %10.2f %10c\n", id1, price1, cat1);
+    printf("%-10d %10.2f %10c\n", id2, price2, cat2);
+    printf("%-10d %10.2f %10c\n", id3, price3, cat3);
+
+    return 0;
+}
 
