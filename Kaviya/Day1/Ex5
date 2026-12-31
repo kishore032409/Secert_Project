@@ -1,1 +1,21 @@
+include <stdio.h>
+
+int main()
+{
+    int a = 143;
+    float b = 3.5f;
+    char c = 'Z';
+    int d = 1000000;
+    double e = 99.99999999;
+    int f = -7;
+
+    printf("Integer: %d\n", a);
+    printf("Float: %f\n", b);
+    printf("Character: %c\n", c);
+    printf("Large Integer: %d\n", d);
+    printf("Double: %.10f\n", e);
+    printf("Negative Integer: %d\n", f);
+
+    return 0;
+}
 
