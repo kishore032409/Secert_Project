@@ -1,1 +1,15 @@
+#include <stdio.h>
+#include<conio.h>
+
+void main()
+{
+    int age = 17;
+
+    printf("%d ", age >= 13);
+    printf("%d ", age < 18);
+    printf("%d ", age >= 13 && age < 20);
+    printf("%d", age != 17);
+
+    getch();
+}
 
