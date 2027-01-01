@@ -1,1 +1,25 @@
+#include<stdio.h>
+int main()
+{
+    int x,y;
+    printf("Enter a x axis : ");
+    scanf("%d",&x);
+    printf("Enter a y axis : ");
+    scanf("%d",&y);
 
+    if(x>0 && y>0)
+    {
+        printf("It lies on first quadrant");
+    }
+    else if(x>0 && y<0)
+    {
+        printf("It lies on fourth quadrant");
+    }
+    else if(x<0 && y<0)
+    {
+        printf("It lies on third quadrant");
+    }
+    else {
+        printf("It lies on second quadrant");
+    }
+}
