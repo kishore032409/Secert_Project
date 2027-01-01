@@ -1,1 +1,13 @@
-
+include <stdio.h>
+int main()
+{
+    int age = 18;
+    printf("Age: %d\n", age);
+    float height = 1.75;
+    printf("Height: % f\n", height);
+    char name = 'L';
+    printf("Name: %c\n", name);
+    double weight = 65.50;
+    printf("Weight: %.f\n", weight);
+    }
+  
