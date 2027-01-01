@@ -1,1 +1,21 @@
 
+#include<stdio.h>
+int main()
+{
+int secret_number=42;
+int n;
+printf("Enter a number between 1 to 100 :" );
+scanf("%d",&n);
+if(n==secret_number)
+{
+printf("Congratulations you guested it 🎊");
+}
+else if (n>secret_number)
+{
+printf("This number is larger ");
+}
+else
+{
+printf("This number is smaller");
+}
+}
