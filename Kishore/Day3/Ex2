@@ -1,1 +1,25 @@
+#include<stdio.h>
+int main()
+{
+    int age;
+    printf("Enter a age : ");
+    scanf("%d",&age);
+
+    if(age<5){
+        printf("Free");
+    }
+    else if(age>=5 && age<=12){
+        printf("You have to pay 10 rupees");
+    }
+    else if (age>=13 && age<=59){
+        printf("You have to pay 25 rupees");
+    }
+    else if(age>=60){
+        printf("You have to 15 rupees");
+    }
+
+    
+}
+
+
 
