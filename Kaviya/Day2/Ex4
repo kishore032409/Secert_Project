@@ -1,1 +1,13 @@
+#include <stdio.h>
+
+int main()
+{
+    int x = 0;
+
+    // Division happens only when x is not zero.
+    printf("%d", x != 0 && 10 / x > 1);
+
+    return 0;
+}
+
 
