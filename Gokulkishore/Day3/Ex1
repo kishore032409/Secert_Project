@@ -1,1 +1,21 @@
+#include <stdio.h>
+#include<conio.h>
 
+void main()
+{
+    int speed;
+
+    printf("Enter bike speed: ");
+    scanf("%d", &speed);
+
+    if (speed > 60)
+    {
+        printf("Too fast");
+    }
+    else
+    {
+        printf("Safe");
+    }
+
+    getch();
+}
