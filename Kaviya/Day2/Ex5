@@ -1,1 +1,15 @@
+#include <stdio.h>
+
+int main()
+{
+    int age = 20;
+    int marks = 68;
+    int sports = 1;
+
+    printf("%d", age >= 18 && (marks >= 60 || sports == 1));
+
+    return 0;
+}
+
+
 
